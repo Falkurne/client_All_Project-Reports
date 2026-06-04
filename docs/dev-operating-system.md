@@ -46,6 +46,7 @@ GitHub is the source of truth for code and reviewable change.
 5. Review
    - Hermes reviews diffs/commits against acceptance criteria.
    - Hermes runs available tests/builds where possible.
+   - Cloud-agent verification should prioritize deterministic commands (`typecheck`, `lint`, `build`, `astro check`, etc.). Do not make Playwright/browser downloads part of default Codex/Cursor startup; use built-in browser tooling if available, otherwise leave visual QA for Hermes/local review.
    - Corbyn makes final merge/deploy/client judgement.
 
 6. Reporting
